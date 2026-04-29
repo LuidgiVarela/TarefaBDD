@@ -1,0 +1,3 @@
+Nome: Luidgi Varela Carneiro
+Matricula: 231011669
+Repositorio GitHub: https://github.com/LuidgiVarela/rottenpotatoes-rails-unb

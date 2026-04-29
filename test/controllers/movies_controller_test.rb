@@ -13,8 +13,8 @@ class MoviesControllerTest < ActionDispatch::IntegrationTest
   test "should expose sorting links" do
     get movies_url
 
-    assert_select "a#title_header[href='#{movies_path(sort: "title")}']", text: "Title"
-    assert_select "a#release_date_header[href='#{movies_path(sort: "release_date")}']", text: "Release Date"
+    assert_select "a#title_header[href='#{movies_path(sort: "title")}']", text: "Título"
+    assert_select "a#release_date_header[href='#{movies_path(sort: "release_date")}']", text: "Data de lançamento"
   end
 
   test "should sort movies by title" do

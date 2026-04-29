@@ -1,16 +1,16 @@
 # RottenPotatoes
 
-## Identificacao
+## Identificação
 
 Nome: Luidgi Varela Carneiro
 
-Matricula: 231011669
+Matrícula: 231011669
 
-Repositorio: https://github.com/LuidgiVarela/rottenpotatoes-rails-unb
+Repositório: https://github.com/LuidgiVarela/rottenpotatoes-rails-unb
 
-## Descricao
+## Descrição
 
-Aplicacao Ruby on Rails com CRUD completo de filmes, seguindo MVC, ActiveRecord
+Aplicação Ruby on Rails com CRUD completo de filmes, seguindo MVC, ActiveRecord
 e rotas RESTful.
 
 ## Requisitos
@@ -36,9 +36,9 @@ http://localhost:3000/movies
 ## Funcionalidades
 
 - Criar, listar, visualizar, editar e remover filmes.
-- Ordenar a listagem por `Title` com `?sort=title`.
-- Ordenar a listagem por `Release Date` com `?sort=release_date`.
-- Destacar visualmente a coluna usada na ordenacao.
+- Ordenar a listagem por título com `?sort=title`.
+- Ordenar a listagem por data de lançamento com `?sort=release_date`.
+- Destacar visualmente a coluna usada na ordenação.
 
 ## Testes
 
