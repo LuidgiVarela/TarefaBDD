@@ -1,5 +1,15 @@
 # RottenPotatoes
 
+## Identificacao
+
+Nome: Luidgi Varela Carneiro
+
+Matricula: 231011669
+
+Repositorio: https://github.com/LuidgiVarela/rottenpotatoes-rails-unb
+
+## Descricao
+
 Aplicacao Ruby on Rails com CRUD completo de filmes, seguindo MVC, ActiveRecord
 e rotas RESTful.
 
