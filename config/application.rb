@@ -2,6 +2,16 @@ require_relative "boot"
 
 require "rails/all"
 
+# Keep Rails 8.1 boot stable on RubyInstaller/Windows by loading these
+# Active Model validation constants before Active Record references them.
+require "active_model/validator"
+require "active_model/validations/helper_methods"
+require "active_model/validations/callbacks"
+require "active_model/validations/presence"
+require "active_model/validations/absence"
+require "active_model/validations/length"
+require "active_model/validations/numericality"
+
 # Require the gems listed in Gemfile, including any gems
 # you've limited to :test, :development, or :production.
 Bundler.require(*Rails.groups)

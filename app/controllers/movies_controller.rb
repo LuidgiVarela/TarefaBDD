@@ -14,6 +14,8 @@ class MoviesController < ApplicationController
       else
         Movie.all
       end
+
+    render :index
   end
 
   # POST /movies/search_tmdb
@@ -25,15 +27,19 @@ class MoviesController < ApplicationController
 
   # GET /movies/1 or /movies/1.json
   def show
+    render :show
   end
 
   # GET /movies/new
   def new
     @movie = Movie.new
+
+    render :new
   end
 
   # GET /movies/1/edit
   def edit
+    render :edit
   end
 
   # POST /movies or /movies.json

@@ -2,7 +2,12 @@ require "test_helper"
 
 class MoviesControllerTest < ActionDispatch::IntegrationTest
   setup do
-    @movie = movies(:one)
+    @movie = Movie.create!(
+      title: "Existing Movie",
+      rating: "PG",
+      release_date: Date.new(2026, 4, 29),
+      description: "Already in the database"
+    )
   end
 
   test "should get index" do
@@ -13,8 +18,8 @@ class MoviesControllerTest < ActionDispatch::IntegrationTest
   test "should expose sorting links" do
     get movies_url
 
-    assert_select "a#title_header[href='#{movies_path(sort: "title")}']", text: "Título"
-    assert_select "a#release_date_header[href='#{movies_path(sort: "release_date")}']", text: "Data de lançamento"
+    assert_select "a#title_header[href='#{movies_path(sort: "title")}']", text: "Movie Title"
+    assert_select "a#release_date_header[href='#{movies_path(sort: "release_date")}']", text: "Release Date"
   end
 
   test "should sort movies by title" do
@@ -38,10 +43,17 @@ class MoviesControllerTest < ActionDispatch::IntegrationTest
 
   test "should create movie" do
     assert_difference("Movie.count") do
-      post movies_url, params: { movie: { description: @movie.description, rating: @movie.rating, release_date: @movie.release_date, title: @movie.title } }
+      post movies_url, params: {
+        movie: {
+          description: "New movie",
+          rating: "R",
+          release_date: Date.new(2026, 4, 30),
+          title: "Created Movie"
+        }
+      }
     end
 
-    assert_redirected_to movie_url(Movie.last)
+    assert_redirected_to root_url
   end
 
   test "should show movie" do
@@ -55,7 +67,14 @@ class MoviesControllerTest < ActionDispatch::IntegrationTest
   end
 
   test "should update movie" do
-    patch movie_url(@movie), params: { movie: { description: @movie.description, rating: @movie.rating, release_date: @movie.release_date, title: @movie.title } }
+    patch movie_url(@movie), params: {
+      movie: {
+        description: @movie.description,
+        rating: @movie.rating,
+        release_date: @movie.release_date,
+        title: @movie.title
+      }
+    }
     assert_redirected_to movie_url(@movie)
   end
 

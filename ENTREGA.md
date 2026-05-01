@@ -18,6 +18,14 @@ cucumber
 
 Tambem e possivel usar `bin/rails` no lugar de `rails`, se preferir os binstubs do projeto.
 
+## Validacao realizada
+
+- `bundle install`: executado com sucesso.
+- `rails db:migrate`: executado com sucesso.
+- `rails db:test:prepare`: executado com sucesso.
+- `cucumber`: 3 cenarios, 24 steps, todos passando.
+- `rails test`: 10 testes, 21 assertions, todos passando.
+
 ## Adaptacoes
 
 - A busca TMDb foi simulada, conforme permitido no enunciado, implementando apenas o sad path.
