@@ -1,7 +1,7 @@
 <%= form_with(model: movie, class: "movie-form") do |form| %>
   <% if movie.errors.any? %>
     <div class="alert alert-danger">
-      <h2><%= pluralize(movie.errors.count, "erro") %> impediram este filme de ser salvo:</h2>
+      <h2><%= pluralize(movie.errors.count, "error") %> prevented this movie from being saved:</h2>
 
       <ul>
         <% movie.errors.each do |error| %>
@@ -12,27 +12,27 @@
   <% end %>
 
   <div class="form-group">
-    <%= form.label :title, "Título", class: "form-label" %>
+    <%= form.label :title, "Title", class: "form-label" %>
     <%= form.text_field :title, class: "form-control" %>
   </div>
 
   <div class="form-group">
-    <%= form.label :rating, "Classificação", class: "form-label" %>
-    <%= form.text_field :rating, class: "form-control", placeholder: "Livre, 10, 12, 14, 16, 18" %>
+    <%= form.label :rating, "Rating", class: "form-label" %>
+    <%= form.select :rating, ["G", "PG", "PG-13", "R", "NC-17"], { include_blank: true }, class: "form-control" %>
   </div>
 
   <div class="form-group">
-    <%= form.label :release_date, "Data de lançamento", class: "form-label" %>
+    <%= form.label :release_date, "Release Date", class: "form-label" %>
     <%= form.date_field :release_date, class: "form-control" %>
   </div>
 
   <div class="form-group">
-    <%= form.label :description, "Descrição", class: "form-label" %>
+    <%= form.label :description, "Description", class: "form-label" %>
     <%= form.textarea :description, class: "form-control", rows: 6 %>
   </div>
 
   <div class="form-actions">
-    <%= form.submit "Salvar filme", class: "btn btn-primary" %>
-    <%= link_to "Cancelar", movies_path, class: "btn btn-secondary" %>
+    <%= form.submit "Save Changes", class: "btn btn-primary" %>
+    <%= link_to "Cancel", movies_path, class: "btn btn-secondary" %>
   </div>
 <% end %>

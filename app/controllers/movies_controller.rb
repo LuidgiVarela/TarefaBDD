@@ -16,6 +16,13 @@ class MoviesController < ApplicationController
       end
   end
 
+  # POST /movies/search_tmdb
+  def search_tmdb
+    search_terms = params[:search_terms].to_s.strip
+
+    redirect_to root_path, alert: "'#{search_terms}' was not found in TMDb."
+  end
+
   # GET /movies/1 or /movies/1.json
   def show
   end
@@ -35,7 +42,7 @@ class MoviesController < ApplicationController
 
     respond_to do |format|
       if @movie.save
-        format.html { redirect_to @movie, notice: "Filme criado com sucesso." }
+        format.html { redirect_to root_path, notice: "Movie was successfully created." }
         format.json { render :show, status: :created, location: @movie }
       else
         format.html { render :new, status: :unprocessable_entity }

@@ -101,11 +101,21 @@ body {
 }
 
 .movie-form,
-.movie-detail {
+.movie-detail,
+.tmdb-search {
   background: #fff;
   border: 1px solid var(--rp-border);
   border-radius: 8px;
   padding: 24px;
+}
+
+.tmdb-search {
+  margin-bottom: 24px;
+}
+
+.tmdb-search h2 {
+  font-size: 1.25rem;
+  margin-bottom: 16px;
 }
 
 .form-group {
