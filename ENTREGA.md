@@ -5,6 +5,7 @@
 - Sad path da busca TMDb: tentativa de buscar um filme inexistente e exibicao da mensagem de erro.
 - Cenario imperativo: adicionar `Zorro` e `Apocalypse Now` pela interface e ordenar pela coluna `Movie Title`.
 - Cenario declarativo: criar filmes diretamente no banco de teste e validar a ordem alfabetica na listagem.
+- O PDF tambem solicita um video de ate 5 minutos demonstrando a execucao e explicando os step definitions.
 
 ## Como rodar
 
