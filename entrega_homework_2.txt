@@ -1,3 +1,4 @@
 Nome: Luidgi Varela Carneiro
 Matricula: 231011669
-Repositorio GitHub: https://github.com/LuidgiVarela/rottenpotatoes-rails-unb
+Repositorio GitHub: https://github.com/LuidgiVarela/TarefaBDD
+Video de apresentacao: https://www.youtube.com/watch?v=5XpHL8_hFIA
